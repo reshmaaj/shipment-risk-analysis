@@ -1,4 +1,4 @@
-# Supply Chain Disruption Analysis & Prediction
+# Shipment Disruption Analysis & Prediction
 
 Analysed shipment data to identify supplier, route and transportation risks, explore disruption patterns, and experiment with machine learning-based disruption prediction.
 
